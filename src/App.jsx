@@ -15,8 +15,6 @@ export default function App() {
     { id: 2, text: 'Pick a good first issue', done: false },
   ])
   const [draft, setDraft] = useState('')
-  // BUG (issue #7): leftover debug console.log
-  console.log('debug: tasks length', tasks.length)
 
   function addTask() {
     // BUG (issue #3): no validation — empty/whitespace-only tasks can be added.
